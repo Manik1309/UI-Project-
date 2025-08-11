@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tech‑Shop Product Page</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">  
+</head>
+<body>
+  <!--Nav bar-->
+  <nav class="navbar px-3 fixed-top" style="background:#18191a; min-height:54px">
+    <a class="navbar-brand" href="productmain.html">Tech-Shop</a>
+    <div class="ms-auto d-flex align-items-center">
+      <button class="icon-btn" title="Search" onclick="alert('Search')"><i class="bi bi-search"></i></button>
+      <a class="icon-btn" title="My Cart" href="#" onclick="alert('My cart')"><i class="bi bi-cart"></i><span
+          class="badge-custom"></span></a>
+      <button class="icon-btn" title="Account" data-bs-toggle="modal" data-bs-target="#accountPrompt"><i
+          class="bi bi-person"></i></button>
+    </div>
+  </nav>
+
+  <div class="container py-5">
+    <h2 class="text-primary mb-4">Tech-Shop</h2>
+    <div class="row">
+      <!-- Left Section: Images -->
+      <div class="col-md-6 d-flex">
+        <!-- Thumbnails -->
+        <div class="col-2 side-thumbs me-3">
+          <img src="images/products/jbl660nc-1.png" class="img-fluid thumbnail-img " alt=" product image" >
+          <img src="images/products/jbl660nc-2.png" class="img-fluid thumbnail-img"  alt=" product image">
+          <img src="images/products/jbl660nc-3.png" class="img-fluid thumbnail-img"  alt=" product image">
+          <img src="images/products/jbl660nc-4.png" class="img-fluid thumbnail-img"  alt=" product image">
+        </div>
+        <!-- Main Image -->
+        <div class="col">
+            <a href="file:///E:/Achiever%20Frontend%20Course/Achiever%20project/UI%20Project/procuct_details.html"></a>
+          <img id="mainProductImage" src="images/products/jbl660nc-1.png" class="img-fluid main-img" alt="Main product image">
+        </div>
+      </div>
+
+      <!-- Right Section: Product Info -->
+      <div class="col-md-6">
+        <h2 class="mb-1">JBL Live 660NC</h2>
+        <p class="text-muted">Wireless Over‑Ear NC Headphones</p>
+
+        <div class="mb-3">
+          <span class="text-warning fs-5">★★★★★</span>
+          <span class="text-muted">(1234 Ratings)</span>
+        </div>
+
+        <div class="mb-3">
+          <span class="h3 text-success">₹9,999</span>
+          <span class="text-muted text-decoration-line-through ms-2">₹14,999</span>
+        </div>
+
+        <p class="text-success mb-1">You save: ₹5,000 (33%)</p>
+        <p class="small">(Inclusive of all taxes)</p>
+
+        <div class="d-grid gap-2 d-sm-flex mb-4">
+          <button class="btn btn-danger btn-lg">Add to cart</button>
+          <button class="btn btn-outline-light btn-lg">Add to wishlist</button>
+        </div>
+
+        <div class="mb-5">
+          <span class="badge bg-success me-2">In Stock</span>
+          <span>No Cost EMI on Credit Card</span>
+          <span class="ms-3">Pay Later & Avail Cashback</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Tabs -->
+    <div class="btn-group mb-3 justify-content-center w-100 " role="group">
+      <button type="button" class="btn bg-danger text-white border-0">Specifications</button>
+      <button type="button" class="btn bg-dark text-white border-0">Overview</button>
+      <button type="button" class="btn bg-dark text-white border-0">Reviews</button>
+    </div>
+
+    <!-- Specifications Table -->
+    <table class="table table-dark table-borderless custom-dark-table">
+      <tbody>
+        <tr><th scope="row">Brand</th><td>JBL</td></tr>
+        <tr><th scope="row">Model</th><td>JBL Live 660NC</td></tr>
+        <tr><th scope="row">Generic Name</th><td>Headphones</td></tr>
+        <tr><th scope="row">Headphone Type</th><td>Over Ear</td></tr>
+        <tr><th scope="row">Connectivity</th><td>Wireless</td></tr>
+        <tr><th scope="row">Microphone</th><td>Yes</td></tr>
+      </tbody>
+    </table>
+     <div class=" d-flex text-align-center justify-content-center gap-5 mt-5 fs-bold">
+            <h3 class="products text-white">Related Products</h3>
+         </div>
+    <div class=" cardtop d-flex flex-wrap gap-5 mt-5 ms-3 mb-5 justify-content-center ">
+<div class="card" style="width: 16rem; background: #18191a; border: 1px solid white;">
+  <img src="images/products/jbl660nc-1.png" class="card-img-top" alt="...">
+  <div class="card-body">
+    <p class="text-danger">★★★★★</p>
+    <h5 class="card-title text-white">JBL Live 660NC</h5>
+    <p class="card-text text-white text-opacity-75">Wireless Over-Ear NC<br>Headphones</p>
+    <p class="border-top border-1 fs-bold "><strong class="text-white ">₹9,999</strong> <del class="text-white text-opacity-50">₹14,999</del></p>
+    <a href="#" class="btn btn-danger align-items-center justify-content-center text-align-center">Add to cart</a>
+  </div>
+</div>
+<div class="card" style="width: 16rem; background: #18191a; border: 1px solid white;">
+  <img src="images/products/boat518-1.png" class="card-img-top" alt="...">
+  <div class="card-body">
+    <p class="text-danger">★★★★★</p>
+    <h5 class="card-title text-white">Boat Rockerz 518</h5>
+    <p class="card-text text-white text-opacity-75">On Ear Wireless Headphones</p>
+    <p class="border-top border-1 fs-bold "><strong class="text-white ">₹1,299</strong> <del class="text-white text-opacity-50">₹3,990</del></p>
+    <a href="#" class="btn btn-danger align-items-center justify-content-center text-align-center">Add to cart</a>
+  </div>
+</div>
+<div class="card" style="width: 16rem; background: #18191a; border: 1px solid white;">
+  <img src="images/products/boat410-1.png" class="card-img-top" alt="...">
+  <div class="card-body">
+    <p class="text-danger">★★★★★</p>
+    <h5 class="card-title text-white">Boat Rockerz 410</h5>
+    <p class="card-text text-white text-opacity-75">Bluetooth & Wired On-Ear Headphones</p>
+    <p class="border-top border-1 fs-bold "><strong class="text-white ">₹1,599</strong> <del class="text-white text-opacity-50">₹2,990</del></p>
+    <a href="#" class="btn btn-danger align-items-center justify-content-center text-align-center">Add to cart</a>
+  </div>
+</div>
+<div class="card" style="width: 16rem; background: #18191a; border: 1px solid white;">
+  <img src="images/products/sonyXb910n-1.png" class="card-img-top" alt="...">
+  <div class="card-body">
+    <p class="text-danger">★★★★★</p>
+    <h5 class="card-title text-white">Sony WH-XB910N</h5>
+    <p class="card-text text-white text-opacity-75">Wireless Over Ear Headphones</p>
+    <p class="border-top border-1 fs-bold "><strong class="text-white ">₹13,489</strong> <del class="text-white text-opacity-50">₹19,999</del></p>
+    <a href="#" class="btn btn-danger align-items-center justify-content-center text-align-center">Add to cart</a>
+  </div>
+</div>
+</div>
+<h2 class="text-center align-items-center justify-content-between m-5 text-white">Our Advantages</h2>
+<div class="d-flex justify-content-between flex-wrap gap-0 mt-5 p-0 text-white">
+  <div class="d-flex flex-wrap justify-content-center align-items-start gap-3">
+<i class="bi bi-truck text-danger fs-3"></i>
+<div>
+<p>Express Delivery <br> Ship in 24 Hours</p>
+</div>
+</div>
+<div class="d-flex flex-wrap justify-content-center align-items-start gap-3">
+<i class="bi bi-shield-check text-danger fs-3"></i>
+<p>Brand Warranty<br> 100% Original products</p>
+</div>
+<div class="d-flex flex-wrap justify-content-center align-items-start gap-3">
+<i class="bi bi-tags text-danger fs-3 "></i>
+<p>Exciting Deals<br> On All prepaid Orders</p>
+</div>
+<div class="d-flex flex-wrap justify-content-center align-items-start gap-3">
+<i class="bi bi-credit-card text-danger fs-3 "></i>
+<p>Secure Payments <br> SSL / Secure Payments</p>
+</div>
+</div>
+</div>
+
+<footer class="footer bg-black py-5 justify-content-center">
+  <div class="container ">
+<div class="row">
+  
+<div class="col-md-4 mb-4">
+  <h5>Tech shop</h5>
+  <p class=" text-white text-opacity-75">Subscribe to our email alert to recive early discount offers,<br>and product info</p>
+  <nav class="">
+  <input type="email Address" name="email" placeholder="email Address*" style="color: white; background-color: black;"><br>
+  <button class="btn btn-subscribe bg-danger text-white">Subscribe</button>
+    </div>
+    <div class="col-md-2 mb-4">
+      <h5>Help</h5>
+      <ul class="list-unstyled text-white text-opacity-75">
+        <li>FAQs</li>
+        <li>Track Order</li>
+        <li>Cancel Order</li>
+        <li>Return Order</li>
+        <li>Warranty Info</li>
+      </ul>
+    </div>
+
+    <div class="col-md-3 mb-4"> 
+    <h5>Policies</h5>
+    <ul class="list-unstyled text-white text-opacity-75">
+      <li>Return Policy</li>
+      <li>Security</li>
+      <li>Sitemap</li>
+      <li>Privacy Policy</li>
+      <li>Terms & Conditions</li>
+    </ul>
+    </div>
+    <div class="col-md-3 mb-4">
+    <h5>Company</h5>
+    <ul class="list-unstyled text-white text-opacity-75">
+      <li>About Us</li>
+      <li>Contact Us</li>
+      <li>Service center</li>
+      <li>Careers</li>
+      <li>Affiliates</li>
+    </ul>
+    </div>
+  </div>
+  </div>
+  </footer>
+<footer class="bg-black border-top border-1"><br>
+  <div class="container">
+    <div class="row align-items-center justify-content-between">
+      <!-- Left side -->
+      <div class="col-md-6 text-start text-white text-opacity-75">
+        <p class="mb-0">2025 | All Rights Reserved © Dinesh kumar Nellore</p>
+      </div>
+
+      <!-- Right side -->
+      <div class="col-md-6 text-end">
+        <div class="d-inline-flex align-items-center gap-3">
+          <i class="bi bi-facebook text-white"></i>
+          <i class="bi bi-instagram text-white"></i>
+          <i class="bi bi-twitter text-white"></i>
+          <i class="bi bi-linkedin text-white"></i>
+          <a href="#top">
+            <button class="btn btn-danger btn-sm"><i class="bi bi-chevron-up"></i></button>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+  </div>
+
+</body>
+</html>
